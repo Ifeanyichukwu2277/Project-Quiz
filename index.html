@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quizcontainer">
+
+        <div id="quizHead">
+           <h1>javascript quiz</h1>
+           <p> Test your knowledge</p>
+
+
+           <div id="questionblock">
+            <p id="questionnumber">question from 1 to 6</p>
+            <h2 id="Questiontext"></h2>
+           </div>
+
+           <div id="Answer-block">
+            <button class="AnswerBtn" onclick="selectAnswer(0)"></button>
+            <button class="AnswerBtn" onclick="selectAnswer(1)"></button>
+            <button class="AnswerBtn" onclick="selectAnswer(2)"></button>
+            <button class="AnswerBtn" onclick="selectAnswer(3)"></button>
+
+           </div>
+
+           <div id="NextBlock"></div>
+           <button id="NextBtn" onclick="nextQuestion()">Next</button>
+        </div>
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

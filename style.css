@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    min-height       : 100vh;
+    display          : flex;
+    justify-content  : center;
+    align-items      : center;
+    background       : linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    font-family      : 'Segoe UI', sans-serif;
+}
+
+#quizcontainer {
+    background       : rgba(255, 255, 255, 0.05);
+    backdrop-filter  : blur(10px);
+    border           : 1px solid rgba(255, 255, 255, 0.1);
+    border-radius    : 20px;
+    padding          : 40px;
+    width            : 600px;
+    box-shadow       : 0 20px 60px rgba(0, 0, 0, 0.3);
+
+}
+
+/* header */
+
+#quizHead{
+    text-align       : center;
+    margin-bottom    : 30px;
+}
+
+#quizHead  h1 {
+    font-size        : 2rem;
+    color            : #f5c518;
+    margin-bottom    : 8px;
+}
+
+#quizHead p {
+    color            : rgba(255, 255, 255, 0.5);
+    font-size        : 0.95rem;
+}
+
+/* Question Block */
+#questionblock{
+    margin-bottom    : 25px;
+}
+
+#questionnumber {
+    color            : #f5c518;
+    font-size        : 0.9rem;
+    margin-bottom    : 10px;
+    font-weight      : bold;
+}
+
+#Questiontext {
+    color            : white;
+    font-size        : 1.2rem;
+    line-height      : 1.6;
+}
+
+/* Answer Buttons */
+#Answer-block{
+    display          : flex;
+    flex-direction   : column;
+    gap              : 12px;
+    margin-bottom    : 25px;
+}
+
+.AnswerBtn {
+    padding          : 14px 20px;
+    font-size        : 0.95rem;
+    border           : 1px solid rgba(255, 255, 255, 0.2);
+    border-radius    : 10px;
+    background       : rgba(255, 255, 255, 0.05);
+    color            : white;
+    cursor           : pointer;
+    text-align       : left;
+    transition       : all 0.2s;
+}
+
+.AnswerBtn:hover:not(:disabled) {
+    background       : rgba(245, 197, 24, 0.2);
+    border-color     : #f5c518;
+    transform        : translateX(5px);    /* slide right on hover */
+}
+
+/* Correct answer — green */
+.AnswerBtn.correct {
+    background       : rgba(39, 174, 96, 0.3);
+    border-color     : #27ae60;
+    color            : #2ecc71;
+    font-weight      : bold;
+}
+
+/* Wrong answer — red */
+.AnswerBtn.wrong {
+    background       : rgba(231, 76, 60, 0.3);
+    border-color     : #e74c3c;
+    color            : #e74c3c;
+    font-weight      : bold;
+}
+
+/* Next Button */
+#NextBlock {
+    text-align       : right;
+}
+
+#nextBtn {
+    padding          : 12px 30px;
+    font-size        : 1rem;
+    border           : none;
+    border-radius    : 10px;
+    background       : #f5c518;
+    color            : #000;
+    font-weight      : bold;
+    cursor           : pointer;
+    transition       : transform 0.2s, opacity 0.2s;
+}
+
+#nextBtn:hover:not(:disabled) {
+    transform        : scale(1.05);
+}
+
+#nextBtn:disabled {
+    opacity          : 0.3;        /* faded when disabled */
+    cursor           : not-allowed;
+}
